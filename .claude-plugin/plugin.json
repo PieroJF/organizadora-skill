@@ -1,0 +1,8 @@
+{
+  "name": "organizadora",
+  "version": "1.0.0",
+  "description": "Organizer session for Claude Code: coordinates worker sessions, is the only channel with the project owner, hands over by units, and names itself ORGANIZADORA <phase> V<n> <PROJECT>",
+  "author": { "name": "PieroJF" },
+  "license": "MIT",
+  "repository": "https://github.com/PieroJF/organizadora-skill"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "organizadora-skill",
+  "owner": { "name": "PieroJF" },
+  "description": "Organizer skill for Claude Code: one session coordinates the others, and names itself ORGANIZADORA <phase> V<n> <PROJECT> with the closed-title mod",
+  "plugins": [
+    {
+      "name": "organizadora",
+      "source": "./",
+      "description": "The organizadora skill and its manual (in Spanish)"
+    },
+    {
+      "name": "closed-title",
+      "source": "./mod/closed-title",
+      "description": "Mod: the rename tool the skill uses for its fixed session name, plus /closed and the close tool"
+    }
+  ]
+}
